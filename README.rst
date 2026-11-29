@@ -59,4 +59,4 @@ Related tools
    :target: https://github.com/Donders-Institute/bidscramble/actions
    :alt: Pytest results
 .. |Zenodo| image:: https://zenodo.org/badge/980550106.svg
-   :target: https://doi.org/10.5281/zenodo.19237187
+   :target: https://doi.org/10.5281/zenodo.19237883
