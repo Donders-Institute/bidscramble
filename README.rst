@@ -58,5 +58,5 @@ Related tools
 .. |Tests| image:: https://github.com/Donders-Institute/bidscramble/actions/workflows/tests.yml/badge.svg
    :target: https://github.com/Donders-Institute/bidscramble/actions
    :alt: Pytest results
-.. |Zenodo| image:: https://zenodo.org/badge/980550106.svg
+.. |Zenodo| image:: https://zenodo.org/badge/DOI/10.5281/zenodo.19237883.svg
    :target: https://doi.org/10.5281/zenodo.19237883
